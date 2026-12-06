@@ -1,0 +1,13 @@
++---------------------+---------------------+-------------------+
+|     AVG(energy)     |    AVG(valence)     | AVG(danceability) |
++---------------------+---------------------+-------------------+
+| 0.65906000000000009 | 0.48444299999999996 |           0.71646 |
++---------------------+---------------------+-------------------+
+
+The user's playlist has an average song energy of 0.66, an average valence of 0.48, and an average danceability of 0.72, measured on a scale of 0 to 1.
+
+The user's Audio Aura can therefore be characterized as energetic, upbeat, and dance-oriented. The average valence score suggests that the playlist does not strongly lean towards either positive or negative musical moods, reflecting a relatively balanced emotional character.
+
+Using AVG(energy), AVG(valence) and AVG(danceability) to determine the user’s Audio Aura may not accurately represent the user’s musical preferences because it does not account for how frequently the user listens to each song.
+
+A better approach would be to analyze a larger collection of the user’s listening history and use the characteristics of the most frequently played songs to determine what kind of music the user is into. This would give a more accurate representation of the user’s Audio Aura than simply calculating the averages of the top 100 songs.
