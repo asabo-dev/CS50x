@@ -1,0 +1,40 @@
+-- Schema for movies.db
+movies/ $ sqlite3 movies.db
+SQLite-3.54 movies.db-> .tables
+directors     movies     people     ratings     stars
+SQLite-3.54 movies.db-> .schema directors
+CREATE TABLE directors (
+    movie_id INTEGER NOT NULL,
+    person_id INTEGER NOT NULL,
+    FOREIGN KEY(movie_id) REFERENCES movies(id),
+    FOREIGN KEY(person_id) REFERENCES people(id)
+);
+SQLite-3.54 movies.db-> .schema movies
+CREATE TABLE movies (
+    id INTEGER,
+    title TEXT NOT NULL,
+    year NUMERIC,
+    PRIMARY KEY(id)
+);
+SQLite-3.54 movies.db-> .schema people
+CREATE TABLE people (
+    id INTEGER,
+    name TEXT NOT NULL,
+    birth NUMERIC,
+    PRIMARY KEY(id)
+);
+SQLite-3.54 movies.db-> .schema ratings
+CREATE TABLE ratings (
+    movie_id INTEGER NOT NULL UNIQUE,
+    rating REAL NOT NULL,
+    votes INTEGER NOT NULL,
+    FOREIGN KEY(movie_id) REFERENCES movies(id)
+);
+SQLite-3.54 movies.db-> .schema stars
+CREATE TABLE stars (
+    movie_id INTEGER NOT NULL,
+    person_id INTEGER NOT NULL,
+    FOREIGN KEY(movie_id) REFERENCES movies(id),
+    FOREIGN KEY(person_id) REFERENCES people(id)
+);
+SQLite-3.54 movies.db-> 
